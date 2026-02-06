@@ -1,7 +1,7 @@
 name = "AlgorithmsInterface"
 uuid = "d1e3940c-cd12-4505-8585-b0a4b322527d"
+version = "0.1.1"
 authors = ["Ronny Bergmann <git@ronnybergmann.net>"]
-version = "0.1.0"
 
 [deps]
 Dates = "ade2ca70-3891-5945-98fb-dc099432e06a"
@@ -13,7 +13,7 @@ Aqua = "0.8"
 Dates = "1.10"
 Printf = "1.10"
 SafeTestsets = "0.1"
-ScopedValues = "1.5.0"
+ScopedValues = "1.5"
 Test = "1.10"
 julia = "1.10"
 
